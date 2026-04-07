@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulaire de Voyage - ATRSSH</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📑 استمارة معلومات السفر<br> Formulaire de Voyage</h2>
+
+    <form id="travelForm">
+
+        <!-- Nom et prénom -->
+        <label>Nom et Prénom / الاسم و اللقب *</label>
+        <input type="text" name="nom" required>
+
+        <!-- Email -->
+        <label>Email *</label>
+        <input type="email" name="email" required>
+
+        <!-- Téléphone -->
+        <label>Numéro de Téléphone / رقم الهاتف *</label>
+        <input type="tel" name="telephone" required>
+
+        <!-- Moyen de transport -->
+        <label>Moyen de Transport / وسيلة النقل *</label>
+        <select id="transport" name="transport" required>
+            <option value="">-- Choisissez / اختر --</option>
+            <option value="Voiture">Voiture / سيارة</option>
+            <option value="Avion">Avion / طائرة</option>
+        </select>
+
+        <!-- Sous-liste voiture -->
+        <div id="chauffeurSection" class="hidden">
+
+            <label>Êtes-vous accompagné d'un chauffeur ?<br>هل ترافقك سائق ؟</label>
+            <select id="chauffeurChoix" name="chauffeurChoix">
+                <option value="">-- Choisissez / اختر --</option>
+                <option value="Oui">Oui / نعم</option>
+                <option value="Non">Non / لا</option>
+            </select>
+
+            <!-- Champ nom chauffeur -->
+            <div id="chauffeurNameSection" class="hidden">
+                <label>Nom et Prénom du chauffeur / اسم و لقب السائق</label>
+                <input type="text" name="chauffeurNom">
+            </div>
+        </div>
+
+        <!-- Date d'arrivée -->
+        <label>Date et Heure d'arrivée / تاريخ و وقت الوصول *</label>
+        <input type="datetime-local" name="arrivee" required>
+
+        <!-- Submit -->
+        <button type="submit">Envoyer / إرسال</button>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
